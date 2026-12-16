@@ -1,5 +1,7 @@
 # Rackituq
 
+> **English:** An agglutinative programming language built in Racket. Inspired by Kalaallisut (Greenlandic), it chains suffixes onto a root, so a whole program can be a single word. It includes a REPL, sample programs, tests and a formal specification. The keywords and documentation are in Spanish.
+
 Un lenguaje de programación **aglutinante** hecho en Racket.
 
 El nombre junta *Racket* con *-tuq*, por el kalaallisut (groenlandés), uno de
