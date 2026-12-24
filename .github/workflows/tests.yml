@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Bogdanp/setup-racket@v1.16
+        with:
+          architecture: x64
+          distribution: full
+          version: stable
+      - run: raco test pruebas.rkt
+      - name: Run a sample program
+        run: racket "Lengua Rackituq.rkt" ejemplos/hola.rkq
