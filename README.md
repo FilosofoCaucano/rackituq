@@ -5,6 +5,8 @@
 [![tests](https://github.com/FilosofoCaucano/rackituq/actions/workflows/tests.yml/badge.svg)](https://github.com/FilosofoCaucano/rackituq/actions/workflows/tests.yml)
 
 > **English:** An agglutinative programming language built in Racket. Inspired by Kalaallisut (Greenlandic), it chains suffixes onto a root, so a whole program can be a single word. It includes a REPL, sample programs, tests and a formal specification. The keywords and documentation are in Spanish.
+>
+> **Português:** Uma linguagem de programação aglutinante feita em Racket. Inspirada no kalaallisut (groenlandês), ela junta sufixos a uma raiz, e assim um programa inteiro pode ser uma única palavra. Inclui um REPL, programas de exemplo, testes e uma especificação formal. As palavras-chave e a documentação estão em espanhol.
 
 **[La historia del proyecto, con imágenes](https://main.dvp96gnnlun1.amplifyapp.com/proyectos/rackituq.html)**
 
